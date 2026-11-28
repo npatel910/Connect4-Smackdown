@@ -1,4 +1,5 @@
 Connect 4: Smackdown
+![Gameplay Preview](gameplay.png)
 
 A wrestling themed, two player Connect 4 game built using Python Turtle Graphics
 
