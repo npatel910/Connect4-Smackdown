@@ -43,3 +43,6 @@ Skills Practiced
 - Computer graphics
 - Animation
 - Git and GitHub
+
+Game Demo
+- [Watch the Connect4 Smackdown Demo](https://drive.google.com/file/d/1YGikixNOHnlY_1uPL2dfkErftcpuxRWM/view?usp=sharing)
