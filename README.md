@@ -1,5 +1,7 @@
 Connect 4: Smackdown
-![Gameplay Preview](gameplay.png)
+
+Game Demo
+- [Watch the Connect4 Smackdown Demo](https://drive.google.com/file/d/1YGikixNOHnlY_1uPL2dfkErftcpuxRWM/view?usp=sharing)
 
 A wrestling themed, two player Connect 4 game built using Python Turtle Graphics
 
@@ -44,5 +46,5 @@ Skills Practiced
 - Animation
 - Git and GitHub
 
-Game Demo
-- [Watch the Connect4 Smackdown Demo](https://drive.google.com/file/d/1YGikixNOHnlY_1uPL2dfkErftcpuxRWM/view?usp=sharing)
+
+![Gameplay Preview](gameplay.png)
